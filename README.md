@@ -1,4 +1,4 @@
-# Super Robot Taisen L -- English v1.5.1
+# Super Robot Taisen L -- English v1.5.2
 
 An unofficial English fan translation for **Super Robot Taisen L** on Nintendo DS. Only patches are distributed; you supply your own clean Japanese ROM.
 
@@ -16,7 +16,7 @@ After playing through it a bit and fixing all the bugs I could spot, I feel like
 - Unified NDS12 BIOS-style font across menus, stats, weapons, story scenes, and battle quotes, so lines keep their full meaning
 - Menus fitted to the screen, plus translated graphics: title screen, terrain icons, battle badges and pop-ups
 - Optional forward-compatible `.bgmpak` vocal BGM packs and an offline **Custom BGM Maker** built into the HTML patcher
-- Anti-piracy checks disabled; JIT/dynarec works on melonDS Android and WatermelonDS
+- Anti-piracy checks disabled; JIT/dynarec works on DeSmuME, melonDS Android, and WatermelonDS (including vocal BGM)
 
 ## Screenshots
 
@@ -26,6 +26,9 @@ After playing through it a bit and fixing all the bugs I could spot, I feel like
 | ![Kaji in Stage 23 story dialogue (NDS12 font)](screenshots/v15-story-2.png) | ![Unit upgrades screen with HIT stat and roster](screenshots/v15-upgrades.png) |
 | ![Battle forecast: Seventh Angel vs Koenig Monster G and Sandrock Kai](screenshots/v15-battle-forecast.png) | ![Canaria cockpit cut-in and battle quote](screenshots/v15-battle-quote.png) |
 | ![Canaria anime cut-in during battle](screenshots/v15-battle-cutin.png) | ![Seventh Angel AT Field badge and damage readout](screenshots/v15-battle-atfield.png) |
+
+## What's new in v1.5.2
+Fixed Abilities/Skills Help right-edge VRAM distortion (`picture_string_check` guard) and the picture-loader archive-ID bug for original cells; redrew Option A graphics in NDS12 (`9 PM Don't Be Late`, 18 mixed-case pilot plates, and the `ICZER ROBO / COMBINE/SPLIT` tab); added 6 full-height NDS12 Battle Forecast pilot plates (`Lunamaria`, `Yamashita`, `Caretaker`, `Kagemaru`, `Mobile Doll`, `Iron Beast`) with 48 px divider clearance; restored broken multi-line Help splices (`Resupply Unit`, `Repair Unit`, `EN Regen`, `Morale Limit Break`, `Shield Defense`, `Laplace Wall`), restored v1.5 UI/skill names, and polished 55 dialogue/straggler lines; and eliminated ARM9 self-modifying code in the vocal BGM streamer (including apply-time conversion of existing v1.5 Stereo/Mono `.bgmpak` packs) so vocal BGM works cleanly under DeSmuME 0.9.13 JIT. Full list in the [v1.5.2 release notes](release_docs/RELEASE_v1.5.2.md). Re-patch from your Japanese ROM; your saves and v1.5 `.bgmpak` vocal BGM packs keep working.
 
 ## What's new in v1.5.1
 Unified the entire UI (Font A) to the crisp **NDS12** font, split **Hit / Accuracy** cleanly (`HIT` pilot stat, `Hit` weapon menu, `Accuracy` unit stat & PU bonuses in widened 48 px columns), fixed the Level Up box Spirit border overflow (`Intuition` / `Resupply`), polished PU bonus labels & spacing (`Air: A` / `Land: A` / `Sea: A` / `Space: A`, `Crit Rate +`, `Special Evd 15%`), shortened `KATOU ORG. SOLDIER` → `Katou Troop`, and applied a full-game 51,705-record audit pass (`Goddiner`, `Saviour`, `Darlian`, `Quinze`, `Mazinkaiser`, `Skull Harken`, `Dragon Hang`, `Susanoh`, `Great Jama Kingdom`, `Diokia City`, Sheryl's hospital line, and broken multi-line skill descriptions). Full list in the [v1.5.1 release notes](release_docs/RELEASE_v1.5.1.md). Re-patch from your Japanese ROM; your saves and v1.5 `.bgmpak` vocal BGM packs keep working.
@@ -46,26 +49,26 @@ Fixes a freeze on the Saving screen when using the Stereo or Mono BGM add-on; th
 A dialogue and presentation pass: about 185 lines corrected for meaning and 380 polished for flow, full names on maps and area titles, and Mission Objectives that name the pilot they need. New: an optional vocal BGM add-on (stereo, with a mono fallback). Older changes are in the [changelog](release_docs/CHANGELOG.md).
 
 ## How to patch
-You need a clean Japanese ROM of the game (BRWJ, revision 0). Only `SRWL_English_v1.5.1.html`, `SRWL_English_v1.5.1.bps`, and `CHECKSUMS.txt` are hosted on GitHub.
+You need a clean Japanese ROM of the game (BRWJ, revision 0). Only `SRWL_English_v1.5.2.html`, `SRWL_English_v1.5.2.bps`, and `CHECKSUMS.txt` are hosted on GitHub.
 
-1. Download `SRWL_English_v1.5.1.html` from the [v1.5.1 release](https://github.com/jignx/SRWL-English/releases/tag/v1.5.1).
-2. Open it in your browser (works offline, nothing is uploaded), choose your ROM, and it saves `SRWL_English_v1.5.1.nds`.
+1. Download `SRWL_English_v1.5.2.html` from the [v1.5.2 release](https://github.com/jignx/SRWL-English/releases/tag/v1.5.2).
+2. Open it in your browser (works offline, nothing is uploaded), choose your ROM, and it saves `SRWL_English_v1.5.2.nds`.
 
-Prefer your own patcher? Apply `SRWL_English_v1.5.1.bps` with Flips and check the result against `CHECKSUMS.txt`. Dump hashes are in [HEADER_COMPATIBILITY.md](release_docs/HEADER_COMPATIBILITY.md).
+Prefer your own patcher? Apply `SRWL_English_v1.5.2.bps` with Flips and check the result against `CHECKSUMS.txt`. Dump hashes are in [HEADER_COMPATIBILITY.md](release_docs/HEADER_COMPATIBILITY.md).
 
 ### Optional Vocal BGM Packs (Forward-Compatible `.bgmpak`)
-To avoid copyright issues on GitHub, the vocal BGM packs are hosted on external mirrors as universal **`.bgmpak`** files. Because `.bgmpak` packs contain no base-ROM SDAT data or hardcoded translation offsets, **one pack works on clean Japanese SRW L, v1.3–v1.5.1, and future English updates** — you don't need to re-download it for future releases.
+To avoid copyright issues on GitHub, the vocal BGM packs are hosted on external mirrors as universal **`.bgmpak`** files. Because `.bgmpak` packs contain no base-ROM SDAT data or hardcoded translation offsets, **one pack works on clean Japanese SRW L, v1.3–v1.5.2, and future English updates** — you don't need to re-download it for future releases.
 
 | Pack | Best For | Size | Gofile | 1fichier | MEGA |
 | :--- | :--- | ---: | :---: | :---: | :---: |
 | **Stereo (`SRWL_StereoBGM.bgmpak`)** | Recommended — 3DS, emulators, modern flashcarts | 131 MB | [Download](https://gofile.io/d/d8DkQTtJ) | [Download](https://1fichier.com/?75b2mtft24n9gxevm0ve) | [Download](https://mega.nz/file/eaBHhLQA#OPyZcIG3Bji9HfDd60e6qmsbjVbPl52-mE3_Ct9MChc) |
 | **Mono (`SRWL_MonoBGM.bgmpak`)** | Smaller file size / older flashcarts | 65 MB | [Download](https://gofile.io/d/rPVRdloF) | [Download](https://1fichier.com/?hsucl54q9puhqog2s9k9) | [Download](https://mega.nz/file/ee5kxJjK#iSNmuWw-EvII8u_mepwMupipWJqoqgPncCb3VjtD6wI) |
 
-To apply: open `SRWL_English_v1.5.1.html`, load your clean Japanese ROM (or an already-patched English ROM), select your `.bgmpak` file in the optional BGM section, and click patch.
+To apply: open `SRWL_English_v1.5.2.html`, load your clean Japanese ROM (or an already-patched English ROM), select your `.bgmpak` file in the optional BGM section, and click patch.
 
 ### How to Add Custom Music & Edit Song Titles
-Open `SRWL_English_v1.5.1.html` and click the **Custom BGM Maker** tab (100% offline in your browser):
-1. Load your clean Japanese ROM or patched `SRWL_English_v1.5.1.nds` (and optionally a `.bgmpak` as a base).
+Open `SRWL_English_v1.5.2.html` and click the **Custom BGM Maker** tab (100% offline in your browser):
+1. Load your clean Japanese ROM or patched `SRWL_English_v1.5.2.nds` (and optionally a `.bgmpak` as a base).
 2. Choose a BGM slot, drop in your audio file (`.mp3`, `.wav`, `.ogg`, `.flac`, etc.), pick Stereo or Mono, adjust volume/looping, and edit the **in-game song title**.
 3. Export a patched `.nds` ROM directly, or save a reusable `.bgmpak` pack for future versions.
 

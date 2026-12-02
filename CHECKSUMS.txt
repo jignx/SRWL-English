@@ -1,13 +1,13 @@
-Super Robot Wars L English v1.5.1
+Super Robot Wars L English v1.5.2
 
-v1.5.1 unifies the entire UI to the NDS12 font, splits Hit/Accuracy cleanly across pilot/weapon/unit screens, fixes the Level Up box Spirit border overflow, and applies a full-game translation and UI audit pass.
+v1.5.2 fixes Abilities/Skills Help right-edge VRAM distortion, redraws Option A graphics and 6 Battle Forecast pilot plates in NDS12, restores broken Help splices and v1.5 skill/UI names, polishes 55 dialogue/proper-noun stragglers, and eliminates ARM9 self-modifying code in the vocal BGM streamer for DeSmuME JIT compatibility (including existing v1.5 .bgmpak packs).
 
 Two patches give the same patched ROM:
-- SRWL_English_v1.5.1.html: offline browser patcher (includes the built-in Custom BGM Maker tab and universal .bgmpak support), accepts both clean dumps below.
-- SRWL_English_v1.5.1.bps: standard BPS patch for the canonical-header dump.
+- SRWL_English_v1.5.2.html: offline browser patcher (includes the built-in Custom BGM Maker tab and universal .bgmpak support), accepts both clean dumps below.
+- SRWL_English_v1.5.2.bps: standard BPS patch for the canonical-header dump.
 
 Optional vocal BGM packs (universal, unchanged from v1.5 — hosted on external mirrors):
-- SRWL_StereoBGM.bgmpak / SRWL_MonoBGM.bgmpak: universal BGM packs (work directly with SRWL_English_v1.5.1.html).
+- SRWL_StereoBGM.bgmpak / SRWL_MonoBGM.bgmpak: universal BGM packs (work directly with SRWL_English_v1.5.2.html).
 
 Clean Japanese ROM (canonical header, not distributed): clean.nds
 Size: 134217728 bytes
@@ -19,14 +19,14 @@ Size: 134217728 bytes
 SHA-256: 1bc8e2e0c3bc93eb10bcc189c829ee028590aa48b7f2e7cdb3a5723ee071f37f
 CRC32: 82804748
 
-HTML patcher: SRWL_English_v1.5.1.html
-Size: 6233325 bytes
-SHA-256: 586cc21cc4d0abec960815704bf785e5fe9642d4f28052dabb1c238d24bc4536
-CRC32: 45C32065
+HTML patcher: SRWL_English_v1.5.2.html
+Size: 6230874 bytes
+SHA-256: aaf851e08f8a80422d2b67738832f50c0dd0c5a6efefe62e5823716cf1322625
+CRC32: 228D05FA
 
-BPS patch: SRWL_English_v1.5.1.bps
-Size: 4530805 bytes
-SHA-256: 2bf28932ff3dfb5e6a462c319b3176e28acf64ec3240737565166f4af71da175
+BPS patch: SRWL_English_v1.5.2.bps
+Size: 4527261 bytes
+SHA-256: 1de0a84ba84f4f81d83263cfd3fff3174ac1c7876382f26aa721cce122bab9be
 CRC32: 2144DF1C
 
 Universal Stereo BGM pack: SRWL_StereoBGM.bgmpak
@@ -37,8 +37,8 @@ Universal Mono BGM pack: SRWL_MonoBGM.bgmpak
 Size: 68661948 bytes
 SHA-256: 9d8fc0e804f1f03c961df3ace50d4e647d9c556718024c789e00a1d9b16d946f
 
-Patched ROM (not distributed): SRWL_English_v1.5.1.nds
-Size: 128458300 bytes
-SHA-1: b78aab9f7cbcccfd2694626bb7a45446bb87a429
-SHA-256: 08077538fcd0563023644b1f9e6c321006ccde166b5357c137277be79f000bd2
-CRC32: 61D1DCE3
+Patched ROM (not distributed): SRWL_English_v1.5.2.nds
+Size: 128461372 bytes
+SHA-1: 2de5322bd952661dd2b39d657baf13231b85757f
+SHA-256: 8bfa1d4767e46ca0036773001406e6fa0dca4680a6af048b89db2312fa584eae
+CRC32: A33BFB60

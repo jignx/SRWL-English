@@ -23,9 +23,10 @@ After playing through it a bit and fixing all the bugs I could spot, I feel like
 | | |
 | --- | --- |
 | ![English title screen and main menu](screenshots/v15-title-screen.png) | ![Mari in Stage 23 story dialogue (NDS12 font)](screenshots/v15-story-1.png) |
-| ![Kaji in Stage 23 story dialogue (NDS12 font)](screenshots/v15-story-2.png) | ![Unit upgrades screen with HIT stat and roster](screenshots/v15-upgrades.png) |
-| ![Battle forecast: Seventh Angel vs Koenig Monster G and Sandrock Kai](screenshots/v15-battle-forecast.png) | ![Canaria cockpit cut-in and battle quote](screenshots/v15-battle-quote.png) |
-| ![Canaria anime cut-in during battle](screenshots/v15-battle-cutin.png) | ![Seventh Angel AT Field badge and damage readout](screenshots/v15-battle-atfield.png) |
+| ![Steel Jeeg and Kenji Kusanagi unit overview (NDS12 UI)](screenshots/v152-jeeg-overview.png) | ![Godannar and Goh Saruwatari unit overview (NDS12 UI)](screenshots/v152-godannar-overview.png) |
+| ![Gaiking Zaul Geyser cut-in (Daiya)](screenshots/v152-gaiking-cutin.png) | ![Gaiking firing Zaul Geyser beam](screenshots/v152-gaiking-beam.png) |
+| ![Steel Jeeg Big Shooter: Tsubaki Mach Drill anime cut-in](screenshots/v152-jeeg-cutin.png) | ![Steel Jeeg twin Mach Drills in battle (Kenji)](screenshots/v152-jeeg-machdrill.png) |
+| ![Mazinger Z battle quote (Kouji)](screenshots/v152-mazinger-quote.png) | ![Mazinger Z Photon Beam impact](screenshots/v152-mazinger-beam.png) |
 
 ## What's new in v1.5.2
 Fixed Abilities/Skills Help right-edge VRAM distortion (`picture_string_check` guard) and the picture-loader archive-ID bug for original cells; redrew Option A graphics in NDS12 (`9 PM Don't Be Late`, 18 mixed-case pilot plates, and the `ICZER ROBO / COMBINE/SPLIT` tab); added 6 full-height NDS12 Battle Forecast pilot plates (`Lunamaria`, `Yamashita`, `Caretaker`, `Kagemaru`, `Mobile Doll`, `Iron Beast`) with 48 px divider clearance; restored broken multi-line Help splices (`Resupply Unit`, `Repair Unit`, `EN Regen`, `Morale Limit Break`, `Shield Defense`, `Laplace Wall`), restored v1.5 UI/skill names, and polished 55 dialogue/straggler lines; and eliminated ARM9 self-modifying code in the vocal BGM streamer (including apply-time conversion of existing v1.5 Stereo/Mono `.bgmpak` packs) so vocal BGM works cleanly under DeSmuME 0.9.13 JIT. Full list in the [v1.5.2 release notes](release_docs/RELEASE_v1.5.2.md). Re-patch from your Japanese ROM; your saves and v1.5 `.bgmpak` vocal BGM packs keep working.

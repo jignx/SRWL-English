@@ -1,5 +1,7 @@
-# Super Robot Taisen L English v1.1.1
+# Super Robot Taisen L English
 
-See the [current README](../README.md) for features, source requirements, patching instructions, credits and known limitations.
-
-Use [CHECKSUMS.txt](../CHECKSUMS.txt) for the exact v1.1.1 patches, clean sources and patched-output hashes. Earlier release hashes do not describe the v1.1.1 output.
+- [Patching instructions and credits](../README.md)
+- [Current release notes](RELEASE_v1.6.md)
+- [Changelog](CHANGELOG.md)
+- [Supported dumps](HEADER_COMPATIBILITY.md)
+- [Checksums](../CHECKSUMS.txt)

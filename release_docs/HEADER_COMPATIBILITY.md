@@ -1,4 +1,18 @@
-# v1.0.1 source headers and patch
+# Source compatibility for v1.6
+
+Use a clean Japanese BRWJ revision 0 dump. The offline HTML patcher supports both headers below. The standalone BPS requires the canonical header. Both routes produce the same English ROM before optional music changes.
+
+| Header | Size | CRC32 | SHA-256 |
+| --- | ---: | --- | --- |
+| Canonical | 134217728 | 1D040BE8 | `a2b666a294df476688ea40e37b9ef53ed609a65bd4a14013ba730057247d594f` |
+| Zeroed extended metadata | 134217728 | 82804748 | `1bc8e2e0c3bc93eb10bcc189c829ee028590aa48b7f2e7cdb3a5723ee071f37f` |
+
+See [CHECKSUMS.txt](../CHECKSUMS.txt) for the output hash. Stop if your input or output fails verification.
+
+---
+
+## Historical instructions for v1.0.1
+
 
 v1.0.1 ships **one patch** for both supported clean dumps: `SRWL_English_v1.0.1.xdelta`.
 
